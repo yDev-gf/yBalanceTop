@@ -1,0 +1,90 @@
+# t.me/ydevstudio
+
+# ybalancetop.invest - инвестировать деньги
+# ybalancetop.top - показать топ инвесторов
+# ybalancetop.finish - завершить раунд (админ)
+# ybalancetop.reload - перезагрузить конфигурацию (админ)
+
+# %ybalancetop_place% - позиция игрока в топе
+# %ybalancetop_invested% - сумма инвестиций игрока
+# %ybalancetop_invested_total% - общая сумма всех инвестиций
+# %ybalancetop_invested_players% - количество инвесторов
+
+# Лимиты
+limits:
+  # Минимальная сумма инвестиций (0 - отключено)
+  min-amount: 100
+  # Максимальная сумма инвестиций (0 - отключено)
+  max-amount: 10000
+  # Кулдаун между инвестициями в секундах (0 - отключено)
+  cooldown: 30
+
+# Призовые места и призы
+prizes:
+  # Кол-во призовых мест
+  count: 3
+  # Команды выдачи приза (выполняются от консоли)
+  commands:
+    1:
+      - "give {player} diamond 1"
+      - "eco give {player} 1000"
+    2:
+      - "give {player} gold_ingot 5"
+    3:
+      - "give {player} iron_ingot 10"
+      - "eco give {player} 250"
+
+# Топ
+top:
+  # Игроков на странице
+  entries-per-page: 5
+
+# Сообщения
+messages:
+  # Префикс
+  prefix: "<gradient:#00AEFF:#0078FD>ʏBᴀʟᴀɴᴄᴇTᴏᴘ</gradient> &7» &f"
+
+  # Общик
+  general:
+    player-only: "&c&l✘&f Эту команду можно использовать только в игре!"
+    no-permission: "&c&l✘&f У вас недостаточно прав для выполнения этой команды!"
+    invalid-number: "&c&l✘&f Неверное число!"
+
+  # Инвестиции
+  invest:
+    success: "&a&l✓&f Вы успешно инвестировали#00AEFF %1&f монет!"
+    insufficient-funds: "&c&l✘&f У вас недостаточно средств для инвестиций!"
+    min-amount: "&c&l✘&f Минимальная сумма инвестиций:#00AEFF %1"
+    max-amount: "&c&l✘&f Максимальная сумма инвестиций:#00AEFF %1"
+    cooldown: "&c&l✘&f Вы не можете инвестировать так часто. Подождите еще#00AEFF %1&f секунд"
+    already-invested: "&c&l✘&f Вы уже инвестировали максимальную сумму в этом раунде!"
+
+  # Топ
+  top:
+    header: "&f Топ инвесторов"
+    entry: "&f%1. %2 &7- &f%3 монет" # %1 - место, %2 - ник, %3 - кол-во монет
+    footer: "&f%1&7 /&f %2"
+    no-data: "&c&l✘ &fПока никто не инвестировал."
+    your-position: "&fВаше место: %1 &7(&f%2 монет&7)"
+
+  # Статистика
+  stats:
+    header: "&fВаша статистика:"
+    invested: "&f Вы инвестировали:#00AEFF %1 монет"
+    position: "&f Ваше место в рейтинге:#00AEFF %1"
+    no-data: "&c Вы еще не инвестировали в этом раунде"
+
+  # Админ
+  admin:
+    finish-success: "&a&l✓&f Призы выданы победителям."
+    finish-no-data: "&c&l✘&f Нет данных для завершения раунда"
+    reload-success: "&a&l✓&f Конфигурация перезагружена!"
+
+  # Помощь
+  help:
+    header: "&7 "
+    invest: "&f/ybt invest <сумма>&7 -&f Инвестировать деньги"
+    top: "&f/ybt top [страница]&7 -&f Показать топ инвесторов"
+    finish: "&f/ybt finish&7 -&f Завершить раунд&7 (админ)"
+    reload: "&f/ybt reload&7 -&f Перезагрузить конфиг&7 (админ)"
+    footer: "&7 "

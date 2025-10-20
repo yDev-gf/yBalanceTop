@@ -1,0 +1,35 @@
+name: yBalanceTop
+version: '${project.version}'
+main: com.whyme.ydev.balancetop.Main
+api-version: '1.16'
+authors: [ydev]
+description: Плагин для организации экономических конкурсов на основе инвестиций
+softdepend: [Vault, PlaceholderAPI]
+
+commands:
+  ybalancetop:
+    description: Основная команда плагина yBalanceTop
+    aliases: [ybaltop, ybtop, ybt]
+    usage: /<command> [invest|top|finish|reload] [аргументы]
+  ybaltop:
+    description: Алиас для команды ybalancetop
+    aliases: [ybtop, ybt]
+  ybtop:
+    description: Алиас для команды ybalancetop
+    aliases: [ybt]
+  ybt:
+    description: Алиас для команды ybalancetop
+
+permissions:
+  ybalancetop.invest:
+    description: Разрешает инвестирование денег
+    default: true
+  ybalancetop.top:
+    description: Разрешает просмотр рейтинга
+    default: true
+  ybalancetop.admin.finish:
+    description: Разрешает завершение раунда и выдачу призов
+    default: op
+  ybalancetop.admin.reload:
+    description: Разрешает перезагрузку конфигурации
+    default: op
